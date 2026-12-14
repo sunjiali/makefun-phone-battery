@@ -1,4 +1,4 @@
-"""What your phone battery really thinks of you."""
+"""What your phone battery really thinks of you, at three percent, deadpan."""
 
 import os
 from pathlib import Path
